@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2
+
+- Documentation updates.
+
 ## 1.2.1
 
 - Documentation updates.

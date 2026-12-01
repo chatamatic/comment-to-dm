@@ -3,8 +3,17 @@
   "name": "io.chatamatic/chatamatic",
   "title": "Chatamatic",
   "description": "Comment-to-DM campaigns for Instagram, Facebook, Threads, LinkedIn and WhatsApp.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "websiteUrl": "https://chatamatic.io/docs/ai-assistants/",
+  "icons": [
+    {
+      "src": "https://chatamatic.io/assets/img/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/chatamatic/comment-to-dm",
     "source": "github"

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Documentation updates.
+
 ## 1.2.0
 
 - Up to date with Chatamatic's current plans.

@@ -90,9 +90,9 @@ an API key from the Chatamatic dashboard in an `Authorization: Bearer` header.
 
 ## Account
 
-Sign up at [app.chatamatic.io](https://app.chatamatic.io/signup). Connecting accounts and building
-campaigns is free; a plan is needed when the first campaign is switched on. Details:
-[chatamatic.io](https://chatamatic.io).
+Sign up at [app.chatamatic.io](https://app.chatamatic.io/signup). Every workspace starts on a free
+plan with one active campaign; paid plans add more campaigns, WhatsApp and higher limits. Details:
+[chatamatic.io](https://chatamatic.io/#pricing).
 
 Documentation: [Connect an AI assistant](https://chatamatic.io/docs/ai-assistants/) ·
 Privacy: [chatamatic.io/privacy](https://chatamatic.io/privacy/) ·

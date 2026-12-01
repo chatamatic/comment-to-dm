@@ -1,0 +1,40 @@
+{
+  "name": "chatamatic",
+  "displayName": "Chatamatic",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Comment-to-DM campaigns for Instagram, Facebook, Threads, LinkedIn and WhatsApp. The agent writes the keyword and the message and sets the campaign up; Chatamatic sends each person your link once.",
+  "author": {
+    "name": "Chatamatic",
+    "email": "hello@chatamatic.io"
+  },
+  "homepage": "https://chatamatic.io/docs/ai-assistants/",
+  "repository": "https://github.com/chatamatic/comment-to-dm",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "comment to dm",
+    "instagram automation",
+    "dm automation",
+    "keyword automation",
+    "lead magnet",
+    "instagram comments",
+    "facebook comments",
+    "whatsapp",
+    "threads",
+    "linkedin",
+    "lead generation",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "marketing",
+    "automation",
+    "social media",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

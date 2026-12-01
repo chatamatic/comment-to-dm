@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.chatamatic/chatamatic",
+  "title": "Chatamatic",
+  "description": "Comment-to-DM campaigns for Instagram, Facebook, Threads, LinkedIn and WhatsApp.",
+  "version": "1.0.0",
+  "websiteUrl": "https://chatamatic.io/docs/ai-assistants/",
+  "repository": {
+    "url": "https://github.com/chatamatic/comment-to-dm",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.chatamatic.io"
+    }
+  ]
+}

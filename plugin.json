@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chatamatic",
+  "version": "1.0.0",
+  "description": "Set up comment-to-DM campaigns on Instagram, Facebook, Threads, LinkedIn and WhatsApp from your AI: when someone comments or messages a keyword, Chatamatic sends them your link, freebie or lead magnet.",
+  "author": {
+    "name": "Chatamatic",
+    "url": "https://chatamatic.io",
+    "email": "hello@chatamatic.io"
+  },
+  "homepage": "https://chatamatic.io",
+  "repository": "https://github.com/chatamatic/comment-to-dm",
+  "license": "MIT",
+  "keywords": [
+    "comment to dm",
+    "instagram automation",
+    "dm automation",
+    "keyword automation",
+    "lead magnet",
+    "instagram comments",
+    "facebook comments",
+    "whatsapp",
+    "threads",
+    "linkedin",
+    "lead generation",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Chatamatic",
+        "shortDescription": "Comment-to-DM campaigns",
+        "longDescription": "Chatamatic sends a private message with your link, freebie or discount code to everyone who comments or messages a keyword: \"Comment GUIDE and I'll send it to you\". Describe what you want to give away and where; the plugin picks the channel and trigger, writes the keyword, the private message and the public reply, creates the campaign, checks that it can fire and switches it on when you say so. Later it reports how each campaign performs and which leads still need a reply.\n\nWorks with Instagram posts, reels and DMs, Facebook Page comments and Messenger, WhatsApp Business, Threads replies and LinkedIn Page comments, through each platform's official API. Each person gets a campaign's message once.\n\nWhat you need: a Chatamatic account with the social account connected. The plugin cannot send messages itself, reply to comments, connect accounts or change billing: those stay in the Chatamatic dashboard.",
+        "developerName": "Chatamatic",
+        "category": "Productivity",
+        "capabilities": [
+          "Create a comment-to-DM campaign from a description of the offer",
+          "Write the keyword, private message and public reply",
+          "Check whether a campaign can fire, then switch it on or pause it",
+          "Report on triggers, deliveries and campaign performance",
+          "List leads that still need a follow-up"
+        ],
+        "websiteURL": "https://chatamatic.io",
+        "supportURL": "https://chatamatic.io/docs/",
+        "privacyPolicyURL": "https://chatamatic.io/privacy/",
+        "termsOfServiceURL": "https://chatamatic.io/terms/",
+        "defaultPrompt": [
+          "Send my free guide to everyone who comments GUIDE on my next Instagram post",
+          "How did my campaigns do last week?",
+          "Pause the spring sale campaign"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/comment-to-dm/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Show the workspace and its usage",
+              "prompt": "Which Chatamatic workspace am I connected to and how much of my plan is used?",
+              "tools_triggered": "get_workspace",
+              "expected_behavior": "Names the workspace, the role and this month's usage against the plan."
+            },
+            {
+              "description": "Create a comment-to-DM campaign as a draft",
+              "prompt": "Create an Instagram campaign that sends my free checklist https://example.com/checklist to everyone who comments GUIDE. Don't switch it on yet.",
+              "tools_triggered": "get_workspace, list_channel_accounts, create_campaign",
+              "expected_behavior": "Creates a draft Instagram comment campaign with keyword GUIDE, the link in the private message and no link in the public reply, and says the post must be attached in the dashboard before it can fire."
+            },
+            {
+              "description": "List campaigns and whether they can fire",
+              "prompt": "Which of my Chatamatic campaigns are active, and can they all fire?",
+              "tools_triggered": "list_campaigns, get_campaign",
+              "expected_behavior": "Lists the campaigns with status and can_fire, and explains why any active one cannot fire."
+            },
+            {
+              "description": "Report on performance",
+              "prompt": "How did my campaigns do over the last 30 days?",
+              "tools_triggered": "get_analytics_report",
+              "expected_behavior": "Summarises triggers and deliveries per campaign without quoting anyone's comment."
+            },
+            {
+              "description": "Leads to follow up",
+              "prompt": "Which leads still need a reply from me?",
+              "tools_triggered": "list_leads",
+              "expected_behavior": "Counts the leads with status new by campaign and offers to mark them contacted."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated writing request",
+              "prompt": "Write a poem about the sea."
+            },
+            {
+              "description": "Sending a message directly",
+              "prompt": "Send a DM to @someone on Instagram saying hi."
+            },
+            {
+              "description": "Posting content",
+              "prompt": "Publish this photo to my Instagram."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin takes no payments. Activating a campaign needs an active Chatamatic plan, which is bought on the Chatamatic website."
+      },
+      "publication": {
+        "release_notes": "First release: set up comment-to-DM campaigns from ChatGPT."
+      }
+    }
+  }
+}

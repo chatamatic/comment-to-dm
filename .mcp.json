@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chatamatic": {
+      "type": "http",
+      "url": "https://mcp.chatamatic.io"
+    }
+  }
+}

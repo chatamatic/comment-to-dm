@@ -1,0 +1,38 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "chatamatic",
+  "description": "Comment-to-DM campaigns, set up by your AI.",
+  "owner": {
+    "name": "Chatamatic",
+    "url": "https://chatamatic.io"
+  },
+  "plugins": [
+    {
+      "name": "chatamatic",
+      "displayName": "Chatamatic",
+      "description": "Set up comment-to-DM campaigns on Instagram, Facebook, Threads, LinkedIn and WhatsApp from your AI: when someone comments or messages a keyword, Chatamatic sends them your link, freebie or lead magnet.",
+      "source": "./",
+      "category": "productivity",
+      "keywords": [
+        "comment to dm",
+        "instagram automation",
+        "dm automation",
+        "keyword automation",
+        "lead magnet",
+        "instagram comments",
+        "facebook comments",
+        "whatsapp",
+        "threads",
+        "linkedin",
+        "lead generation",
+        "mcp"
+      ],
+      "tags": [
+        "marketing",
+        "social media",
+        "automation",
+        "lead generation"
+      ]
+    }
+  ]
+}

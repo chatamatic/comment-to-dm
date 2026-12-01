@@ -24,8 +24,10 @@ available, ask the person to connect it: in a chat app, add it as a custom conne
 address; in a coding agent, add it as an HTTP MCP server. The first call opens a Chatamatic page in
 the browser: sign in (or sign up), pick the workspace, approve. No key to paste.
 
-No Chatamatic account yet? Sign-up is at https://app.chatamatic.io/signup. Connecting accounts and
-building campaigns is free; a paid plan is only needed when the first campaign is switched on.
+No Chatamatic account yet? Sign-up is at https://app.chatamatic.io/signup. Every workspace starts
+on the free plan: one active campaign and 100 triggers a month on Instagram, Facebook, Threads and
+LinkedIn, with a short "via chatamatic.io" line under each message. WhatsApp, more campaigns and no
+line need a paid plan.
 
 Without the server you can still plan the campaign with the person (keyword, message, post caption)
 using the guidance below, and tell them how to connect so you can set it up.
@@ -136,9 +138,9 @@ Call `get_campaign`. Switch it on only when `can_fire` is true (or the only thin
 post that `listen_for_next_post` is waiting for) and the person has said yes: `set_campaign_status`
 with `active`. Look at each attached post's `wont_fire_reason` too.
 
-Activating checks the plan. A refusal (no subscription yet, too many active campaigns for the
-plan) is correct and comes with a sentence explaining it: pass it on, and point to
-https://app.chatamatic.io/billing. Do not retry.
+Activating checks the plan. A refusal (the plan's active campaigns are used up, WhatsApp on the
+free plan, a failed payment) is correct and comes with a sentence explaining it: pass it on, and
+point to https://app.chatamatic.io/billing. Do not retry.
 
 ### 8. Afterwards
 

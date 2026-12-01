@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "chatamatic",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Set up comment-to-DM campaigns on Instagram, Facebook, Threads, LinkedIn and WhatsApp from your AI: when someone comments or messages a keyword, Chatamatic sends them your link, freebie or lead magnet.",
   "author": {
     "name": "Chatamatic",
@@ -47,7 +47,7 @@
         "privacyPolicyURL": "https://chatamatic.io/privacy/",
         "termsOfServiceURL": "https://chatamatic.io/terms/",
         "defaultPrompt": [
-          "Send my free guide to everyone who comments GUIDE on my next Instagram post",
+          "Send my free guide to everyone who comments GUIDE on my next post",
           "How did my campaigns do last week?",
           "Pause the spring sale campaign"
         ],
@@ -66,9 +66,9 @@
             },
             {
               "description": "Create a comment-to-DM campaign as a draft",
-              "prompt": "Create an Instagram campaign that sends my free checklist https://example.com/checklist to everyone who comments GUIDE. Don't switch it on yet.",
+              "prompt": "Create a Facebook campaign that sends my free checklist https://example.com/checklist to everyone who comments GUIDE. Don't switch it on yet.",
               "tools_triggered": "get_workspace, list_channel_accounts, create_campaign, list_posts",
-              "expected_behavior": "Creates a draft Instagram comment campaign with keyword GUIDE, the link in the private message and no link in the public reply, and, before anything is switched on, finds the post with list_posts or offers to wait for the next one."
+              "expected_behavior": "Creates a draft Facebook comment campaign with keyword GUIDE, the link in the private message and no link in the public reply, and, before anything is switched on, finds the post with list_posts or offers to wait for the next one."
             },
             {
               "description": "List campaigns and whether they can fire",
@@ -105,10 +105,10 @@
           ]
         },
         "commerce": false,
-        "commerce_description": "The plugin takes no payments. Activating a campaign needs an active Chatamatic plan, which is bought on the Chatamatic website."
+        "commerce_description": "The plugin takes no payments. Plans are chosen and paid for only on the Chatamatic website."
       },
       "publication": {
-        "release_notes": "First release: set up comment-to-DM campaigns from ChatGPT."
+        "release_notes": "First release: set up comment-to-DM campaigns in conversation."
       }
     }
   }

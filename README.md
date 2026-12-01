@@ -32,8 +32,9 @@ Works with any MCP client: chat apps that take custom connectors, coding agents,
 1. The assistant checks which workspace and social accounts are connected.
 2. It proposes the keyword, the private message and the public reply, and creates the campaign as a
    draft.
-3. For a comment campaign you pick the post in the Chatamatic dashboard (the assistant gives you the
-   link). DM and WhatsApp campaigns need no post.
+3. For a comment campaign it finds the post with you and attaches it, or waits for your next post
+   or reel and attaches itself when it goes out. DM-to-DM, story reply and WhatsApp campaigns need
+   no post.
 4. When the campaign can fire and you say yes, the assistant switches it on.
 5. Everyone who uses the keyword gets the message once, through the platform's official API.
 

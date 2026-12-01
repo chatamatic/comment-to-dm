@@ -1,7 +1,8 @@
 # Campaign recipes
 
 Each recipe gives the post line, the keyword, the messages and the `create_campaign` fields. Adapt the
-wording to the business's voice and audience language; keep the structure.
+wording to the business's voice and audience language; keep the structure. How to write each piece:
+[writing-guide.md](writing-guide.md).
 
 ## Free guide or checklist (Instagram post or reel)
 
@@ -20,7 +21,8 @@ Post line: `Comment GUIDE and I'll DM you the free checklist 📋`
 }
 ```
 
-Then attach the post in the dashboard and activate.
+Then find the post with `list_posts`, `attach_posts`, and activate. For a reel that is not out yet,
+use `listen_for_next_post` instead (see below).
 
 ## Discount code
 
@@ -51,7 +53,7 @@ For "Comment PRICE" posts where people ask what something costs:
 - `keyword_primary`: `PRICE`, aliases `HOW MUCH`, `COST`
 - `delivery_message`: the price and the product link, one sentence.
 
-## Story replies and "DM me" (Instagram or Messenger)
+## DM-to-DM: story replies and "DM me" (Instagram or Messenger)
 
 Post or story line: `DM me RECIPE for the full recipe`
 
@@ -65,7 +67,12 @@ Post or story line: `DM me RECIPE for the full recipe`
 }
 ```
 
-No post to attach: it answers any DM to the account that contains the word.
+No post to attach: it answers any DM to the account that contains the word, including replies to
+stories. With several Instagram accounts connected, limit it to one with `update_campaign`
+`channel_account_ids`.
+
+To cover both the comments on a post and the DMs, create two campaigns with the same keyword and
+message: one `comment`, one `dm`.
 
 ## WhatsApp
 
@@ -91,7 +98,7 @@ Threads cannot send private messages, so the public reply is the delivery:
 }
 ```
 
-Attach the Threads post in the dashboard.
+Attach the Threads post with `list_posts` (`channel_type: threads`) and `attach_posts`.
 
 ## Threads or LinkedIn: collect leads
 
@@ -105,11 +112,32 @@ When the business wants to reach out themselves (consulting, B2B, high-touch off
 Afterwards, `list_leads` with status `new` is the list to contact; `update_lead_status` marks each one
 done.
 
+## Next reel or post, not out yet
+
+Someone preparing a post: "set it up for the reel I'm posting tonight".
+
+1. `create_campaign` as usual, then `set_campaign_status` `active` once they approve (it answers
+   nobody until a post is attached, so this is safe and means it catches the first comment).
+2. `listen_for_next_post` with the Instagram account's id, `caption_contains` a hashtag or word that
+   will be in the caption (`#mealplan`), and `wait_hours: 24`.
+3. When the reel goes out, the campaign attaches to it by itself. `get_campaign` shows the post
+   under `posts`, and the rule disappears from `next_post_rules`.
+
+A Facebook post scheduled on facebook.com is visible before it goes out: `list_posts` shows it with
+`is_scheduled: true`, and it can be attached directly.
+
+## Limited-time offer
+
+- `starts_at` when the offer opens, `ends_at` when it closes (ISO 8601 with the person's offset).
+- Activate it in advance: it answers nobody before `starts_at` and pauses itself at `ends_at`, so
+  nobody gets a code after the deadline.
+- Say the deadline in the message too: "until Sunday midnight".
+
 ## Choosing between them
 
 | Goal | Best fit |
 |------|----------|
 | Grow an email list or deliver a freebie | Instagram or Facebook comment campaign |
-| Answer the same question asked in DMs again and again | Instagram/Messenger `dm`, or WhatsApp `message` |
+| Answer the same question asked in DMs or story replies again and again | Instagram/Messenger `dm` (DM-to-DM), or WhatsApp `message` |
 | Reach a professional audience | LinkedIn lead collection |
 | Engagement on Threads without DMs | Threads public reply |

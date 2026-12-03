@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4
+
+- The Claude plugin uses the shared icon again; the separate copy is removed.
+
 ## 1.2.3
 
 - Documentation updates.

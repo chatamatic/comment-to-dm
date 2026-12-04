@@ -49,12 +49,16 @@ Works with any MCP client: chat apps that take custom connectors, coding agents,
 Threads and LinkedIn do not let any app send private messages, so campaigns there reply in public or
 collect leads.
 
-## What the assistant cannot do
+## What the assistant can and cannot do
 
-On purpose: send a message to anyone, reply to a comment itself, read what people wrote, connect or
-disconnect accounts, change your plan, or invite people. A mistaken or misled assistant cannot
-message your audience. It acts with the role of the person who connected it, and plan limits apply
-exactly as in the dashboard.
+No tool sends a message or posts a reply itself, connects or disconnects accounts, changes your
+plan or invites people. The assistant does not see what people wrote: for each lead it sees the
+name and profile link the platform gives, the keyword that matched, and your notes.
+
+It can switch campaigns on, and a live campaign answers real people automatically. So the skill
+creates campaigns as drafts, and switches one on, pauses it or changes a live one only after you
+agree. It acts with the role of the person who connected it, and plan limits apply exactly as in
+the dashboard.
 
 ## Install
 

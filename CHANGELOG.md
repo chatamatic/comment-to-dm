@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.7
+
+- No image files in the repository: directories take the logo from chatamatic.io.
+
 ## 1.2.6
 
 - Maintenance release; no changes to the skill.

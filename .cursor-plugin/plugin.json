@@ -1,7 +1,7 @@
 {
   "name": "chatamatic",
   "displayName": "Chatamatic",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
@@ -13,7 +13,7 @@
   "homepage": "https://chatamatic.io/docs/ai-assistants/",
   "repository": "https://github.com/chatamatic/comment-to-dm",
   "license": "MIT",
-  "logo": "assets/icon.png",
+  "logo": "https://chatamatic.io/assets/img/icon-512.png",
   "keywords": [
     "comment to dm",
     "instagram automation",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.6
+
+- Maintenance release; no changes to the skill.
+
 ## 1.2.5
 
 - Says exactly what the assistant can see and do: no tool sends a message or returns what people

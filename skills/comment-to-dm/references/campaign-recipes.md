@@ -15,7 +15,7 @@ Post line: `Comment GUIDE and I'll DM you the free checklist 📋`
   "trigger_type": "comment",
   "keyword_primary": "GUIDE",
   "keyword_aliases": ["GUIDES", "CHECKLIST"],
-  "delivery_message": "Here's your free checklist 👇 https://example.com/checklist\n\nAny questions, just reply here.",
+  "delivery_message": "Here's your free checklist 👇 [your link]\n\nAny questions, just reply here.",
   "comment_reply_enabled": true,
   "comment_reply_text": "Sent! Check your DMs 📩"
 }
@@ -29,7 +29,7 @@ use `listen_for_next_post` instead (see below).
 Post line: `Comment CODE for 20% off this week`
 
 - `keyword_primary`: `CODE`
-- `delivery_message`: `Your code: SPRING20 — 20% off everything until Sunday. Shop here: https://example.com`
+- `delivery_message`: `Your code: SPRING20 — 20% off everything until Sunday. Shop here: [your link]`
 - `ends_at`: the end of the offer, so the campaign stops itself.
 - Public reply: `Sent you the code 🎉`. Never the code itself in public.
 
@@ -63,7 +63,7 @@ Post or story line: `DM me RECIPE for the full recipe`
   "channel_type": "instagram",
   "trigger_type": "dm",
   "keyword_primary": "RECIPE",
-  "delivery_message": "Here it is 🍝 https://example.com/recipe"
+  "delivery_message": "Here it is 🍝 [your link]"
 }
 ```
 
@@ -94,7 +94,7 @@ Threads cannot send private messages, so the public reply is the delivery:
   "keyword_primary": "TEMPLATE",
   "collects_leads": false,
   "comment_reply_enabled": true,
-  "comment_reply_text": "Here you go: https://example.com/template"
+  "comment_reply_text": "Here you go: [your link]"
 }
 ```
 
@@ -123,7 +123,7 @@ Someone preparing a post: "set it up for the reel I'm posting tonight".
 3. When the reel goes out, the campaign attaches to it by itself. `get_campaign` shows the post
    under `posts`, and the rule disappears from `next_post_rules`.
 
-A Facebook post scheduled on facebook.com is visible before it goes out: `list_posts` shows it with
+A Facebook post scheduled on Facebook itself is visible before it goes out: `list_posts` shows it with
 `is_scheduled: true`, and it can be attached directly.
 
 ## Limited-time offer

@@ -60,37 +60,14 @@ creates campaigns as drafts, and switches one on, pauses it or changes a live on
 agree. It acts with the role of the person who connected it, and plan limits apply exactly as in
 the dashboard.
 
-## Install
+## Getting started
 
-### Claude Code
+Add **Chatamatic** from your AI assistant's plugin or connector directory, or connect the server
+address above as a custom connector. The first time the assistant uses a Chatamatic tool, your
+browser opens: sign in, pick the workspace, approve.
 
-```bash
-claude plugin marketplace add chatamatic/comment-to-dm
-claude plugin install chatamatic@chatamatic
-```
-
-The first time the assistant uses a Chatamatic tool, your browser opens: sign in, pick the
-workspace, approve.
-
-### Cursor
-
-Install **Chatamatic** from the Cursor marketplace, or add the server to `~/.cursor/mcp.json`:
-
-```json
-{ "mcpServers": { "chatamatic": { "url": "https://mcp.chatamatic.io" } } }
-```
-
-### Chat apps (custom connector)
-
-Add a custom connector with the address `https://mcp.chatamatic.io`, then sign in when the
-Chatamatic page opens. To give the assistant the skill as well, upload the
-[`skills/comment-to-dm`](skills/comment-to-dm) folder as a skill where your app supports skills.
-
-### Any other agent
-
-Copy [`skills/comment-to-dm`](skills/comment-to-dm) into your agent's skills folder and add the
-MCP server `https://mcp.chatamatic.io` (streamable HTTP, OAuth). Agents without a browser can send
-an API key from the Chatamatic dashboard in an `Authorization: Bearer` header.
+Step-by-step instructions for each assistant are in
+[Connect an AI assistant](https://chatamatic.io/docs/ai-assistants/).
 
 ## Account
 

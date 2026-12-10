@@ -19,14 +19,14 @@ message, attach the post, check they can fire, switch them on, and later read ho
 
 ## Setup
 
-The tools come from the Chatamatic MCP server at `https://mcp.chatamatic.io`. If they are not
-available, ask the person to connect it: in a chat app, add it as a custom connector with that
-address; in a coding agent, add it as an HTTP MCP server. The first call opens a Chatamatic page in
-the browser: sign in (or sign up), pick the workspace, approve. No key to paste.
+The tools come from the Chatamatic MCP server. If they are not available, ask the person to
+connect it: Chatamatic's documentation has the server's address and the steps for chat apps and
+coding agents. The first call opens a Chatamatic page in the browser: sign in (or sign up), pick
+the workspace, approve. No key to paste.
 
-No Chatamatic account yet? Sign-up is at https://app.chatamatic.io/signup. Every workspace starts
+No Chatamatic account yet? Signing up on the Chatamatic website takes a minute. Every workspace starts
 on the free plan: one active campaign and 100 triggers a month on Instagram, Facebook, Threads and
-LinkedIn, with a short "via chatamatic.io" line under each message. WhatsApp, more campaigns and no
+LinkedIn, with a short "via Chatamatic" line under each message. WhatsApp, more campaigns and no
 line need a paid plan.
 
 Without the server you can still plan the campaign with the person (keyword, message, post caption)
@@ -50,7 +50,7 @@ using the guidance below, and tell them how to connect so you can set it up.
 
 There is deliberately no tool that sends a message, replies to a comment, connects an account,
 changes billing or invites people. Switching a campaign on is different: a live campaign answers
-real people automatically, so treat activating, and changing a live campaign, like sending. Those happen in the dashboard at https://app.chatamatic.io. If
+real people automatically, so treat activating, and changing a live campaign, like sending. Those happen in the Chatamatic dashboard. If
 a task needs one, say what to do there; do not look for a way around it.
 
 ## Building a campaign
@@ -59,7 +59,7 @@ a task needs one, say what to do there; do not look for a way around it.
 
 Call `get_workspace`, then `list_channel_accounts`.
 
-- **No account on the channel they want:** they connect it at https://app.chatamatic.io/integrations
+- **No account on the channel they want:** they connect it in the dashboard under Integrations
   (Instagram, Facebook Pages, Threads, LinkedIn Pages, WhatsApp). Wait for that before creating a
   campaign on that channel.
 - **An account shows a problem** (needs reconnecting, an error): tell them; a campaign on it will
@@ -141,7 +141,7 @@ with `active`. Look at each attached post's `wont_fire_reason` too.
 
 Activating checks the plan. A refusal (the plan's active campaigns are used up, WhatsApp on the
 free plan, a failed payment) is correct and comes with a sentence explaining it: pass it on, and
-point to https://app.chatamatic.io/billing. Do not retry.
+point to Billing in the dashboard. Do not retry.
 
 ### 8. Afterwards
 

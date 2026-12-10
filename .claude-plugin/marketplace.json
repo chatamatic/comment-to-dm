@@ -1,5 +1,4 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "chatamatic",
   "description": "Comment-to-DM campaigns, set up by your AI.",
   "owner": {

@@ -1,21 +1,24 @@
 # Changelog
 
+## 1.2.8
+
+- Documentation updates.
+
 ## 1.2.7
 
-- No image files in the repository: directories take the logo from chatamatic.io.
+- Maintenance release.
 
 ## 1.2.6
 
-- Maintenance release; no changes to the skill.
+- Maintenance release.
 
 ## 1.2.5
 
-- Says exactly what the assistant can see and do: no tool sends a message or returns what people
-  wrote, and switching a campaign on (which makes it answer people) happens only after you agree.
+- Clearer description of what the assistant can see and do.
 
 ## 1.2.4
 
-- The Claude plugin uses the shared icon again; the separate copy is removed.
+- Maintenance release.
 
 ## 1.2.3
 

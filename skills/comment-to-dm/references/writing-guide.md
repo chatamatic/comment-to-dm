@@ -54,14 +54,14 @@ The one message each person gets. Instagram, Facebook (Messenger) and WhatsApp.
 Good:
 
 ```
-Here's your free 7-day meal plan 🥗 https://example.com/plan
+Here's your free 7-day meal plan 🥗 [your link]
 
 Start with day 1 tonight and tell me how it goes!
 ```
 
 ```
 {first_name}, your 20% code is SPRING20 🎉 It works on everything until Sunday:
-https://example.com/shop
+[your link]
 ```
 
 Weak, and why:
@@ -97,7 +97,7 @@ do not follow may land in requests.
   point is the private message.
 
 On **Threads** (when not collecting leads) the public reply *is* the delivery, so it carries the
-link: "Here you go {username}: https://example.com/template". On **LinkedIn** and on Threads lead
+link: "Here you go {username}: [your link]". On **LinkedIn** and on Threads lead
 campaigns it is a thank-you: "Thanks! I'll message you today."
 
 Limits: Threads 500, LinkedIn 1250, Instagram 2200, Facebook 8000 characters.
@@ -121,7 +121,7 @@ Show the person a short summary to approve:
 ```
 Channel:      Instagram, comments on your next reel
 Keyword:      GUIDE (also GUIDES, GUÍA)
-They get:     Here's your free 7-day meal plan 🥗 https://example.com/plan …
+They get:     Here's your free 7-day meal plan 🥗 [your link] …
 Public reply: Sent! Check your DMs 📩
 Caption line: Comment GUIDE and I'll DM you the free meal plan 🥗
 Runs:         from when the reel goes out, until Sunday 23:59
